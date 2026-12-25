@@ -1,0 +1,91 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "AeroDrive Actuator",
+      "code": "PRJ-2401",
+      "customer": "AeroDynamics",
+      "owner": "Maya Chen",
+      "status": "Green",
+      "stage": "Validation",
+      "due": "2026-03-28"
+    },
+    {
+      "id": 2,
+      "name": "EV Thermal Module",
+      "code": "PRJ-2408",
+      "customer": "Volt Motors",
+      "owner": "James Wright",
+      "status": "Yellow",
+      "stage": "Prototype",
+      "due": "2026-02-14"
+    },
+    {
+      "id": 3,
+      "name": "Railway Control Unit",
+      "code": "PRJ-2512",
+      "customer": "Metro Rail",
+      "owner": "Priya Shah",
+      "status": "Red",
+      "stage": "Design",
+      "due": "2026-01-30"
+    },
+    {
+      "id": 4,
+      "name": "Surgical Pump Assembly",
+      "code": "PRJ-2518",
+      "customer": "MedNova",
+      "owner": "Daniel Kim",
+      "status": "Green",
+      "stage": "Launch",
+      "due": "2026-04-12"
+    }
+  ],
+  "integrations": [
+    {
+      "id": 1,
+      "name": "Enterprise ERP",
+      "type": "ERP",
+      "status": "Connected",
+      "last": "Today, 10:42 AM",
+      "detail": "SAP S/4HANA · Customer / PO data",
+      "mode": "Demo"
+    },
+    {
+      "id": 2,
+      "name": "Shop Floor MES",
+      "type": "MES / Shop Floor",
+      "status": "Connected",
+      "last": "Today, 10:39 AM",
+      "detail": "Siemens Opcenter · Work orders / output",
+      "mode": "Demo"
+    },
+    {
+      "id": 3,
+      "name": "Engineering PLM",
+      "type": "PLM / Engineering",
+      "status": "Attention",
+      "last": "Today, 09:18 AM",
+      "detail": "Teamcenter · BOM / ECO / drawings",
+      "mode": "Demo"
+    },
+    {
+      "id": 4,
+      "name": "Quality & Lab QMS",
+      "type": "QMS / Lab Systems",
+      "status": "Connected",
+      "last": "Today, 10:35 AM",
+      "detail": "ETQ Reliance · NCR / test results",
+      "mode": "Demo"
+    },
+    {
+      "id": 5,
+      "name": "Warehouse & Logistics",
+      "type": "WMS / Logistics",
+      "status": "Disconnected",
+      "last": "Yesterday, 06:22 PM",
+      "detail": "Oracle WMS · Inventory / shipment",
+      "mode": "Demo"
+    }
+  ]
+}
